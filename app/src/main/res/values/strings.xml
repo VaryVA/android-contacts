@@ -1,3 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">playlist-maker-android-VoikinaVarvara</string>
+    <string name="app_name">Music player</string>
+    <string name="search">Поиск</string>
+    <string name="settings">Настройки</string>
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="share_app">Поделиться приложением</string>
+    <string name="write_to_support">Написать разработчикам</string>
+    <string name="user_agreement">Пользовательское соглашение</string>
+    <string name="back">Назад</string>
+    <string name="clear">Очистить</string>
+    <string name="share_message">Android-разработчик: https://practicum.yandex.ru/android-developer/</string>
+    <string name="support_email">bawa_почта@gmail.com</string>
+    <string name="support_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="support_text">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="agreement_url">https://yandex.ru/legal/practicum_offer/</string>
 </resources>
